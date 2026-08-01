@@ -1,11 +1,11 @@
-import Header from "./components/Header";
-import Menu from "./components/Menu";
-import Footer from "./components/Footer";
+import CoffeeHeader from "./components/layout/Header";
+import Menu from "./components/menu/Menu";
+import Footer from "./components/layout/Footer";
 
 function App() {
   return (
     <>
-      <Header />
+      <CoffeeHeader />
       <Menu />
       <Footer />
     </>
