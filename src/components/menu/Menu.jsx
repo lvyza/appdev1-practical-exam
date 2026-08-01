@@ -1,9 +1,10 @@
+import "./Menu.css";
 import MenuItem from "./MenuItem";
 import Divider from "./Divider";
 
 function Menu() {
   return (
-    <>
+    <div className="menu">
       <MenuItem
         name="Espresso"
         description="Strong and bold coffee."
@@ -25,7 +26,7 @@ function Menu() {
         description="Smooth espresso with milk."
         price={170}
       />
-    </>
+    </div>
   );
 }
 

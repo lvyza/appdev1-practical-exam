@@ -1,11 +1,12 @@
 import { SHOP_NAME, TAGLINE } from "../menu/menuData";
+import "./Header.css";
+
 
 function Header() {
   return (
     <header>
-      <h1>{SHOP_NAME}</h1>
+      <h1 className="highlight">{SHOP_NAME}</h1>
       <p>{TAGLINE}</p>
-      <hr />
     </header>
   );
 }

@@ -1,0 +1,12 @@
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+}
+
+.menu section {
+  border: 1px solid #8b4513;
+  padding: 15px;
+  border-radius: 8px;
+}
