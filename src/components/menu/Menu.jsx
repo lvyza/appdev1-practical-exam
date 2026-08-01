@@ -7,6 +7,7 @@ function Menu() {
       <MenuItem
         name="Espresso"
         description="Strong and bold coffee."
+        price={120}
       />
 
       <Divider />
@@ -14,6 +15,7 @@ function Menu() {
       <MenuItem
         name="Cappuccino"
         description="Espresso with steamed milk."
+        price={150}
       />
 
       <Divider />
@@ -21,6 +23,7 @@ function Menu() {
       <MenuItem
         name="Latte"
         description="Smooth espresso with milk."
+        price={170}
       />
     </>
   );
